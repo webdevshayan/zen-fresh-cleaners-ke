@@ -6,7 +6,7 @@ Static marketing site for **Zen Fresh Cleaners KE** (Nairobi deep cleaning, sofa
 | --- | --- | --- |
 | Landing | `index.html` | Editorial landing with quote form, packages, services |
 | Service detail | `service-detail.html` | Service detail & scope |
-| Nairobi areas | `nairobi-areas.html` | Service areas + Google Business Profile optimizer |
+| Nairobi areas | `nairobi-areas.html` | Interactive Nairobi service-area map & dispatch zones |
 
 `docs/zen_fresh_blue_conversion_design_system.md` holds the Stitch "Zen Fresh Blue" conversion design system.
 
