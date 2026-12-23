@@ -13,11 +13,17 @@ Static marketing site for **Zen Fresh Cleaners KE** (Nairobi deep cleaning, sofa
 ## Notes
 
 - The pages ship exactly as exported by Stitch: self-contained HTML using the
-  Tailwind CDN and Google-hosted preview images. Swap in real photos and a
-  compiled Tailwind build when they become available.
+  Tailwind CDN. All photography is served from Unsplash's CDN
+  (`images.unsplash.com`) — no Google/AIDA-proxied images.
 - Cross-page links were rewritten from the Stitch-relative paths to clean,
   extensionless URLs (`/service-detail`, `/nairobi-areas`) and served with
   `cleanUrls` via `vercel.json`.
+
+## Live
+
+Production: https://zenfreshcleanerske.vercel.app (Vercel normalizes the
+project name; the hyphenated `zen-fresh-cleaners-ke.vercel.app` is not a valid
+hostname).
 
 ## Deploy
 
