@@ -1,0 +1,41 @@
+name: Deploy to Vercel
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: vercel-production-zen-fresh-cleaners-ke
+  cancel-in-progress: false
+
+# Credentials live in repo Settings > Secrets and variables > Actions:
+#   VERCEL_TOKEN — a Vercel account token (the same one the portfolio repo uses).
+# Never echoed, never printed, referenced only through ${{ secrets.* }}.
+# The first deploy auto-creates and links the Vercel project
+# `zen-fresh-cleaners-ke`, so no VERCEL_ORG_ID / VERCEL_PROJECT_ID is required.
+
+jobs:
+  deploy:
+    name: Production deploy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Guard — VERCEL_TOKEN secret must exist
+        env:
+          HAS_TOKEN: ${{ secrets.VERCEL_TOKEN != '' }}
+        run: |
+          if [ "$HAS_TOKEN" != "true" ]; then
+            echo "::error::Add the repo secret VERCEL_TOKEN (Settings > Secrets and variables > Actions) to enable production deploys."
+            exit 1
+          fi
+
+      - name: Install Vercel CLI
+        run: npm install -g vercel@latest
+
+      - name: Deploy to production
+        run: vercel deploy --prod --yes --token=${{ secrets.VERCEL_TOKEN }}
