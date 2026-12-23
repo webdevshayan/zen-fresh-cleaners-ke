@@ -13,29 +13,53 @@ concurrency:
   cancel-in-progress: false
 
 # Credentials live in repo Settings > Secrets and variables > Actions:
-#   VERCEL_TOKEN — a Vercel account token (the same one the portfolio repo uses).
+#   VERCEL_TOKEN       — a Vercel token with access to the zen-fresh-cleaners-ke
+#                        project (a project-scoped token from that project, or a
+#                        full account token).
+#   VERCEL_ORG_ID      — the scope/team ID of that project (Vercel: Project
+#                        Settings > General > Org ID).
+#   VERCEL_PROJECT_ID  — that project's ID (same settings page).
 # Never echoed, never printed, referenced only through ${{ secrets.* }}.
-# The first deploy auto-creates and links the Vercel project
-# `zen-fresh-cleaners-ke`, so no VERCEL_ORG_ID / VERCEL_PROJECT_ID is required.
+#
+# A project-scoped token can't read the account, so the auto-create flow
+# (`vercel deploy` without a link) fails with "This token can't read your
+# account". The pull + build + prebuilt-deploy flow below targets exactly the
+# project the IDs name and works with a scoped token - the same pattern the
+# portfolio repo uses.
 
 jobs:
   deploy:
     name: Production deploy
     runs-on: ubuntu-latest
+    env:
+      VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+      VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
     steps:
       - uses: actions/checkout@v7
 
-      - name: Guard — VERCEL_TOKEN secret must exist
+      - name: Guard — VERCEL_TOKEN, VERCEL_ORG_ID, VERCEL_PROJECT_ID must exist
         env:
           HAS_TOKEN: ${{ secrets.VERCEL_TOKEN != '' }}
+          HAS_ORG: ${{ secrets.VERCEL_ORG_ID != '' }}
+          HAS_PROJECT: ${{ secrets.VERCEL_PROJECT_ID != '' }}
         run: |
-          if [ "$HAS_TOKEN" != "true" ]; then
-            echo "::error::Add the repo secret VERCEL_TOKEN (Settings > Secrets and variables > Actions) to enable production deploys."
+          missing=""
+          [ "$HAS_TOKEN" != "true" ] && missing="$missing VERCEL_TOKEN"
+          [ "$HAS_ORG" != "true" ] && missing="$missing VERCEL_ORG_ID"
+          [ "$HAS_PROJECT" != "true" ] && missing="$missing VERCEL_PROJECT_ID"
+          if [ -n "$missing" ]; then
+            echo "::error::Add repo secrets:$missing (Settings > Secrets and variables > Actions). VERCEL_TOKEN must access the zen-fresh-cleaners-ke project; VERCEL_ORG_ID and VERCEL_PROJECT_ID come from that project's Settings > General in Vercel."
             exit 1
           fi
 
       - name: Install Vercel CLI
         run: npm install -g vercel@latest
 
+      - name: Pull Vercel environment
+        run: vercel pull --yes --environment=production --token=${{ secrets.VERCEL_TOKEN }}
+
+      - name: Build
+        run: vercel build --prod --token=${{ secrets.VERCEL_TOKEN }}
+
       - name: Deploy to production
-        run: vercel deploy --prod --yes --token=${{ secrets.VERCEL_TOKEN }}
+        run: vercel deploy --prebuilt --prod --token=${{ secrets.VERCEL_TOKEN }}

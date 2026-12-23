@@ -24,8 +24,17 @@ Static marketing site for **Zen Fresh Cleaners KE** (Nairobi deep cleaning, sofa
 GitHub Actions deploys to Vercel production on every push to `main`
 (`.github/workflows/deploy.yml`, manual runs via `workflow_dispatch`).
 
-One-time setup: add the repo secret `VERCEL_TOKEN`
-(Settings → Secrets and variables → Actions; same Vercel account token used by
-the `portfolio` repo). On the first deploy the workflow auto-creates and links
-the Vercel project `zen-fresh-cleaners-ke` — no `VERCEL_ORG_ID` / `PROJECT_ID`
-setup needed.
+One-time setup — add three repo secrets (Settings → Secrets and variables →
+Actions):
+
+| Secret | Value |
+| --- | --- |
+| `VERCEL_TOKEN` | a Vercel token with access to the `zen-fresh-cleaners-ke` project (project-scoped token from that project, or a full account token) |
+| `VERCEL_ORG_ID` | that project's scope/team ID — Vercel: Project Settings → General → Org ID |
+| `VERCEL_PROJECT_ID` | that project's ID — same settings page |
+
+The workflow uses the pull + build + prebuilt deploy flow, which works with a
+project-scoped token (auto-creating the project requires an account-wide
+token). If the project doesn't exist yet, create it once in Vercel
+(Add New → Project → import `webdevshayan/zen-fresh-cleaners-ke`, or an empty
+project named `zen-fresh-cleaners-ke`), then copy the two IDs into the secrets.
