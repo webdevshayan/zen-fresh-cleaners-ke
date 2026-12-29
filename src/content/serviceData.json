@@ -1,0 +1,102 @@
+{
+  "deep": {
+    "eyebrow": "01 / Signature Home Reset",
+    "title": "Full Home Deep Cleaning",
+    "subtitle": "Top-to-bottom scrubbing of kitchens, bathrooms, tile grout, window tracks, and skirting boards for a complete residential reset.",
+    "img": "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1600&q=80",
+    "alt": "Freshly deep-cleaned kitchen counter and sink",
+    "team": "2–4 Cleaners",
+    "duration": "3–6 Hours",
+    "dry": "Same Day",
+    "equipment": "Our crew arrives with commercial-grade vacuums, grout brushes, non-abrasive descalers, and food-safe kitchen degreasers suitable for granite, quartz, ceramic tile, and hardwood floors.",
+    "wa": "https://wa.me/254119222333?text=Hi%20ZEN%20FRESH%20CLEANERS%20KE%2C%20I%E2%80%99d%20like%20a%20quote%20for%20Deep%20Cleaning.",
+    "items": [
+      "Kitchen hood, hob & backsplash degreasing",
+      "Bathroom glass descaling & tile grout scrub",
+      "Interior window tracks, sills & frames",
+      "Switches, door handles & skirting boards",
+      "Cabinet exteriors, wardrobes & ledges",
+      "Final room-by-room walk-through with you"
+    ]
+  },
+  "sofa": {
+    "eyebrow": "02 / Upholstery Extraction",
+    "title": "Sofa & Lounge Cleaning",
+    "subtitle": "Deep hot-water extraction that lifts trapped Nairobi dust, food spills, and odors from fabric and leatherette seating without soaking cushions.",
+    "img": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1600&q=80",
+    "alt": "Technician performing deep sofa extraction on fabric upholstery",
+    "team": "1–2 Specialists",
+    "duration": "1.5–3 Hours",
+    "dry": "3–5 Hours",
+    "equipment": "Low-moisture upholstery extraction machines paired with pH-balanced fabric shampoos and leatherette conditioners that protect stitching and color.",
+    "wa": "https://wa.me/254119222333?text=Hi%20ZEN%20FRESH%20CLEANERS%20KE%2C%20I%E2%80%99d%20like%20a%20quote%20for%20Sofa%20Cleaning.",
+    "items": [
+      "Pre-vacuuming of crevices & cushion seams",
+      "Targeted spot & armrest grease treatment",
+      "Deep extraction across seats & backrests",
+      "Odor-neutralizing rinse for pet/family homes",
+      "Fabric-safe grooming & moisture check",
+      "Dining chairs & ottoman add-on support"
+    ]
+  },
+  "carpet": {
+    "eyebrow": "03 / Rug & Floor Fiber Care",
+    "title": "Carpet & Area Rug Cleaning",
+    "subtitle": "Removes tracked-in dust, traffic-lane dullness, and stubborn spots while restoring soft pile texture for homes and offices.",
+    "img": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1600&q=80",
+    "alt": "Clean Nairobi living room with freshly extracted rug and sofa",
+    "team": "1–2 Specialists",
+    "duration": "1.5–3 Hours",
+    "dry": "4–6 Hours",
+    "equipment": "High-suction carpet extractors and gentle rotary agitation designed for wool, synthetic, shaggy, and wall-to-wall office carpets.",
+    "wa": "https://wa.me/254119222333?text=Hi%20ZEN%20FRESH%20CLEANERS%20KE%2C%20I%E2%80%99d%20like%20a%20quote%20for%20Carpet%20Cleaning.",
+    "items": [
+      "Dry soil & dust-mite pre-extraction",
+      "High-traffic lane pre-spray treatment",
+      "Hot-water extraction & stain lifting",
+      "Edge & fringe detailing for area rugs",
+      "Deodorizing finish with zero sticky residue",
+      "On-site drying guidance for airflow"
+    ]
+  },
+  "mattress": {
+    "eyebrow": "04 / Sleep Hygiene",
+    "title": "Mattress Sanitization",
+    "subtitle": "Targeted sanitization, stain treatment, and allergen extraction to reduce dust mites and odors for cleaner, fresher sleep.",
+    "img": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1600&q=80",
+    "alt": "Hygienic residential interior detail",
+    "team": "1–2 Specialists",
+    "duration": "1–2 Hours",
+    "dry": "3–4 Hours",
+    "equipment": "Controlled-moisture extraction tools and hypoallergenic sanitizers safe for memory foam, spring, and pillow-top mattresses.",
+    "wa": "https://wa.me/254119222333?text=Hi%20ZEN%20FRESH%20CLEANERS%20KE%2C%20I%E2%80%99d%20like%20a%20quote%20for%20Mattress%20Cleaning.",
+    "items": [
+      "Both-sides high-filtration vacuuming",
+      "Sweat & spill stain pre-treatment",
+      "Low-moisture steam & extraction pass",
+      "Dust-mite & allergen reduction treatment",
+      "Odor neutralization for fresh sleep",
+      "Safe for children’s & guest mattresses"
+    ]
+  },
+  "handover": {
+    "eyebrow": "05 / Landlords, Hosts & Builders",
+    "title": "Move-In & Post-Construction",
+    "subtitle": "Empty-unit handover cleaning and after-builders dust, grout-haze, and paint-speck removal timed to your key exchange.",
+    "img": "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1600&q=80",
+    "alt": "Spotless move-in ready kitchen",
+    "team": "3–5 Cleaners",
+    "duration": "4–8 Hours",
+    "dry": "Ready Immediately",
+    "equipment": "HEPA fine-dust vacuums, non-scratch scrapers, grout-haze neutralizers, and full-surface sanitizers for newly built or vacated units.",
+    "wa": "https://wa.me/254119222333?text=Hi%20ZEN%20FRESH%20CLEANERS%20KE%2C%20I%E2%80%99d%20like%20a%20quote%20for%20Move-In%20or%20Post-Construction%20Cleaning.",
+    "items": [
+      "Inside wardrobes, drawers & kitchen cabinets",
+      "Paint speck & cement/grout haze removal",
+      "Full bathroom descaling & fixture polish",
+      "Window glass, tracks & balcony wash",
+      "Airbnb linen-ready surface sanitization",
+      "Supervisor handover sign-off check"
+    ]
+  }
+}

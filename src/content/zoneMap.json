@@ -1,0 +1,37 @@
+{
+  "westlands": {
+    "title": "Westlands, Kilimani & Kileleshwa",
+    "window": "Same-Day / Next-Day",
+    "desc": "High-frequency dispatch zone for apartments, Airbnb turnovers, executive offices, and sofa/carpet extraction.",
+    "estates": "Westlands, Kilimani, Kileleshwa, Lavington, Riverside, Waiyaki Way.",
+    "popular": "Deep Cleaning, Sofa & Carpet Extraction, Airbnb Handover."
+  },
+  "runda": {
+    "title": "Runda, Gigiri & Parklands",
+    "window": "Next-Day Slots",
+    "desc": "Dedicated residential and diplomatic-zone crews equipped for multi-bedroom homes, upholstery, and curtain care.",
+    "estates": "Runda, Gigiri, Rosslyn, Nyari, Muthaiga, Parklands.",
+    "popular": "Full Home Deep Clean, Curtain & Mattress Sanitization."
+  },
+  "karen": {
+    "title": "Karen & Lang’ata",
+    "window": "Scheduled Dispatch",
+    "desc": "Full-day deep-clean teams for family homes, townhouses, and move-in/move-out handovers.",
+    "estates": "Karen, Hardy, Lang’ata, Ngong Road corridor.",
+    "popular": "5+ Bed Deep Cleaning, Move-In / Post-Construction."
+  },
+  "cbd": {
+    "title": "CBD, Upper Hill & South B/C",
+    "window": "Same-Day / Off-Hours",
+    "desc": "Early-morning, evening, and weekend commercial crews for offices, clinics, and residential estates.",
+    "estates": "Nairobi CBD, Upper Hill, Community, South B, South C, Mombasa Rd.",
+    "popular": "Office / Commercial Cleaning, Carpet & Chair Extraction."
+  },
+  "kiambu": {
+    "title": "Kiambu Road & Ruaka",
+    "window": "Next-Day Slots",
+    "desc": "Mobile teams serving gated estates, new developments, and apartments along Kiambu Road and Ruaka.",
+    "estates": "Ruaka, Runda Mumwe, Kiambu Road, Ridgeways, Thindigua.",
+    "popular": "Move-In Cleaning, Post-Construction, Sofa Extraction."
+  }
+}
