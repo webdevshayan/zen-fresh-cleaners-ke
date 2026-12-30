@@ -1229,7 +1229,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       }
     })();
 
-    // Lead Form Submission
+    // Lead Form Submission — sends the quote summary to WhatsApp
+    var WHATSAPP_NUMBER = '254119222333'; // ZEN FRESH CLEANERS KE business WhatsApp (0119 222 333)
     var leadForm = document.getElementById('leadForm');
     var formStatus = document.getElementById('formStatus');
     if (leadForm && formStatus) {
@@ -1239,14 +1240,26 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           leadForm.reportValidity();
           return;
         }
-        var serviceVal = document.getElementById('service').value;
-        var locationVal = document.getElementById('location').value;
+        var val = function (id) {
+          var el = document.getElementById(id);
+          return el ? el.value.trim() : '';
+        };
+        var serviceVal = val('service');
+        var locationVal = val('location');
         window.zenFreshTrack('quote_form_submit', {
           service: serviceVal,
           location: locationVal
         });
+        var summary = 'Hi ZEN FRESH CLEANERS KE, I would like a cleaning quote.'
+          + '\nName: ' + (val('name') || 'Not specified')
+          + '\nPhone: ' + (val('phone') || 'Not specified')
+          + '\nService: ' + (serviceVal || 'Not specified')
+          + '\nLocation: ' + (locationVal || 'Not specified')
+          + '\nDetails: ' + (val('message') || '—');
+        var waUrl = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(summary);
+        window.open(waUrl, '_blank', 'noopener,noreferrer');
         formStatus.className = 'rounded-md p-4 text-body-md border border-light-primary bg-light-secondary-container text-light-on-secondary-container';
-        formStatus.textContent = 'Thank you. Your quote request for ' + (serviceVal || 'cleaning') + ' has been recorded. For immediate assistance, call 0119 222 333 or message us on WhatsApp.';
+        formStatus.textContent = 'Opening WhatsApp to send your request… If it did not open, call 0119 222 333 or message us directly.';
         formStatus.classList.remove('hidden');
         leadForm.reset();
       });
