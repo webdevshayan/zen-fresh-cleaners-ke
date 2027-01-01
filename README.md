@@ -44,3 +44,11 @@ project-scoped token (auto-creating the project requires an account-wide
 token). If the project doesn't exist yet, create it once in Vercel
 (Add New → Project → import `webdevshayan/zen-fresh-cleaners-ke`, or an empty
 project named `zen-fresh-cleaners-ke`), then copy the two IDs into the secrets.
+
+## Author
+
+Shayan Ali (webdevshayan@gmail.com)
+
+## License
+
+MIT
